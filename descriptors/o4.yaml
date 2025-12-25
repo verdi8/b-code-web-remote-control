@@ -1,0 +1,34 @@
+spec: "1.0"
+code: "verdi8/o4/royal"
+name: O4 Robot
+description: |
+  The O4 robot is a fork of the Otto 4-legged robot, designed for enhanced stability and mobility. It features four legs, each equipped with servo motors for precise movement control. The O4 robot is also a proof-of-of-concept
+  for the `b-code` protocol and the software ecosystem surrounding it.
+version: 1.0-royal
+website: 
+image: https://example.com/images/o4_robot.png
+capabilities:
+  displays:
+  sounds:
+    1:
+      name: startup sound
+      tags: [jingle]
+    10:
+      name: happy birthday tune
+      tags: [melody]
+    11:
+      name: jingle bells tune
+      tags: [melody]
+    12:
+      name: imperial march theme
+      tags: [melody]
+  gestures:
+  actions:
+    1:
+      name: salute
+  movements:
+    directions:
+    unit-of-movement:
+      translation:
+      rotation:
+
