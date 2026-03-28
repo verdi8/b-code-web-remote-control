@@ -1,34 +1,178 @@
 spec: "1.0"
 code: "verdi8/o4/royal"
-name: O4 Robot
+product-line: O4 Robot
+model: O4 Robot Original
+version: 1.0
+codename: royal
 description: |
   The O4 robot is a fork of the Otto 4-legged robot, designed for enhanced stability and mobility. It features four legs, each equipped with servo motors for precise movement control. The O4 robot is also a proof-of-of-concept
   for the `b-code` protocol and the software ecosystem surrounding it.
-version: 1.0-royal
 website: 
 image: https://example.com/images/o4_robot.png
+software:
+  firmwares:
+    - verdi8-bcode v1.0
+hardware:
+  processor: verdi8 v2.0
+  memory: 512KB RAM
+  connectivity:
+    - WiFi
+    - Bluetooth
+  power: rechargeable Li-Po battery
+  sensors:
+    - ultrasonic distance sensor
+    - infrared sensor
+    - accelerometer
+    - gyroscope
 capabilities:
   displays:
+    #
+    # Still images
+    #
+    - code: 1
+      name: Zero digit
+      tags: [still image, digit]
+    - code: 2
+      name: One digit
+      tags: [still image, digit]
+    - code: 3
+      name: Two digit
+      tags: [still image, digit]
+    - code: 4
+      name: Three digit
+      tags: [still image, digit]
+    - code: 5
+      name: Four digit
+      tags: [still image, digit]
+    - code: 6
+      name: Five digit
+      tags: [still image, digit]
+    - code: 7
+      name: Six digit
+      tags: [still image, digit]
+    - code: 8
+      name: Seven digit
+      tags: [still image, digit]
+    - code: 9
+      name: Eight digit
+      tags: [still image, digit]
+    - code: 10
+      name: Nine digit
+      tags: [still image, digit]
+    - code: 11
+      name: Smile
+      tags: [still image]
+    - code: 12
+      name: Happy Open
+      tags: [still image]
+    - code: 13
+      name: Happy Closed
+      tags: [still image]
+    - code: 14
+      name: Heart
+      tags: [still image]
+    - code: 15
+      name: Big Surprise
+      tags: [still image]
+    - code: 16
+      name: Small Surprise
+      tags: [still image]
+    - code: 17
+      name: Tongue Out
+      tags: [still image]
+    - code: 18
+      name: Vampire 1
+      tags: [still image]
+    - code: 19
+      name: Vampire 2
+      tags: [still image]
+    - code: 20
+      name: Line Mouth
+      tags: [still image]
+    - code: 21
+      name: Confused
+      tags: [still image]
+    - code: 22
+      name: Diagonal
+      tags: [still image]
+    - code: 23
+      name: Sad
+      tags: [still image]
+    - code: 24
+      name: Sad Open
+      tags: [still image]
+    - code: 25
+      name: Sad Closed
+      tags: [still image]
+    - code: 26
+      name: OK Mouth
+      tags: [still image]
+    - code: 27
+      name: X Mouth
+      tags: [still image]
+    - code: 28
+      name: Interrogation
+      tags: [still image]
+    - code: 29
+      name: Thunder
+      tags: [still image]
+    - code: 30
+      name: Culito
+      tags: [still image]
+    - code: 31
+      name: Angry
+      tags: [still image]
+    #
+    # Animations
+    #
+    - code: 201
+      name: Little Uuh
+      tags: [animation]
+    - code: 202
+      name: Dream Mouth
+      tags: [animation]
+    - code: 203
+      name: Adivinawi
+      tags: [animation]
+    - code: 204
+      name: Wave
+      tags: [animation]
+    - code: 205
+      name: Otto
+      tags: [animation]
   sounds:
-    1:
+    - code: 1
       name: startup sound
       tags: [jingle]
-    10:
+    - code: 11
       name: happy birthday tune
       tags: [melody]
-    11:
+    - code: 12
       name: jingle bells tune
       tags: [melody]
-    12:
+    - code: 13
       name: imperial march theme
       tags: [melody]
   gestures:
   actions:
-    1:
+    - code: 1
       name: salute
+      tags: [greeting]
   movements:
-    directions:
-    unit-of-movement:
-      translation:
-      rotation:
+    translation:
+      units:
+        label: steps
+        min: 1
+        max: 5
+        step: 1
+        default: 1
+      directions:
+
+    rotation:
+      units:
+        label: degrees
+        min: 15
+        max: 360
+        step: 15
+        default: 90
 
